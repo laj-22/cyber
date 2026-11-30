@@ -3,6 +3,14 @@
 - type: github
   icon: "fab fa-github"
 
+- type: linkedin
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/lujainn/"
+
+- type: portfolio
+  icon: "fas fa-briefcase"
+  url: "https://laj-22.github.io/lujainMomani-portfolio/"
+
 
 
 # Uncomment and complete the url below to enable more contact options

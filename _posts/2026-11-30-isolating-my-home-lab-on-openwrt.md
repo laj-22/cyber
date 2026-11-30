@@ -6,6 +6,8 @@ description: One router port turned into an isolated lab network, so a deliberat
 date: 2026-11-30 18:08:48 +0400
 media_subpath: /assets/img/posts/isolating-my-home-lab-on-openwrt
 image: lab-isolation-test.png
+weight: 2
+project: Home lab
 ---
 > For educational purposes only. Everything here was done on equipment I own or with explicit permission. Only test networks and systems you own or are authorized to test.
 {: .prompt-info }

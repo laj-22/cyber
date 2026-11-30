@@ -1,7 +1,7 @@
 ---
 title: Scripts
 icon: fas fa-code
-order: 4
+order: 5
 ---
 
 Scripts and config files used in my posts. Each post links to the ones it uses.

@@ -1,7 +1,7 @@
 ---
 # the default layout is 'page'
 icon: fas fa-info-circle
-order: 5
+order: 6
 ---
 
 I'm **Lujain Almomani**, a Telecommunication & IoT engineer who works on security from both sides: I build systems that detect attacks, and I break systems to understand how they fail.
@@ -10,7 +10,7 @@ This site is the hands-on record of that work. Every post is something I built, 
 
 ## Highlights
 
-- **[AstraIPS](https://github.com/laj-22/AstraIPS)**: my thesis, a two-layer intrusion prevention system for MQTT IoT networks on a Raspberry Pi 5 (Snort 3 with a custom Lua preprocessor plus a BiLSTM classifier). 97.7% accuracy, 29 ms inference at 2.5% CPU. **1st of 89** at the UOWD Research Competition, accepted in **IEEE Access**.
+- **[AstraIPS](https://github.com/laj-22/AstraIPS)**: my thesis, a two-layer intrusion prevention system for MQTT IoT networks on a Raspberry Pi 5 (Snort 3 with a custom Lua preprocessor plus a BiLSTM classifier). 97.7% accuracy, 29 ms inference at 2.5% CPU. **1st of 89** at the UOWD Research Competition, published in **[IEEE Access](https://ieeexplore.ieee.org/document/11811366/)**.
 - **From Clicks to Collision**: a full cyber-physical kill chain against a ROS robot, from Wi-Fi breach to LiDAR spoofing. **2nd place, Hack My Robot, CSAW'25**.
 - **Vehicular network security**: machine-learning and hardware-accelerated intrusion detection for VANETs, published.
 - **Research Assistant at UOWD**: machine learning to detect GNSS spoofing and jamming.
