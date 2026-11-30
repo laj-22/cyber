@@ -5,7 +5,7 @@ tags: [homelab, openwrt, firewall, networking, raspberry-pi]
 description: One router port turned into an isolated lab network, so a deliberately vulnerable Raspberry Pi can reach the internet but never my home devices.
 date: 2026-11-30 18:08:48 +0400
 media_subpath: /assets/img/posts/isolating-my-home-lab-on-openwrt
-image: lab-isolation-test.png
+image: cover.png
 weight: 2
 project: Home lab
 ---
@@ -14,7 +14,7 @@ project: Home lab
 
 ## Goal
 
-I wanted a Raspberry Pi running Kali for practice labs, including deliberately vulnerable apps. The rule: it may reach the internet, and I may reach it from my laptop, but **it must never be able to start a connection to anything else at home** (my Nextcloud server, laptop, phone).
+I wanted a Raspberry Pi running Kali for practice labs, including deliberately vulnerable apps. The rule: it may reach the internet, and I may reach it from my laptop, but **it must never be able to start a connection to anything else at home** (servers, laptops, phones).
 
 ## Setup
 
@@ -87,5 +87,5 @@ _SSH from the home network into the lab still works: the stateful firewall lets 
 
 ## What I'd do differently
 
-- Check what the lab box's own firewall allows *before* moving it. My Parrot install only allowed SSH from its own subnet, which would have locked me out after the move.
-- Tailscale on a lab machine would tunnel straight around this firewall. Keep it off, or restrict it with ACLs.
+- Check the lab box's own firewall *before* moving it. If it only allows SSH from its current subnet, you lock yourself out the moment it moves.
+- Any VPN or overlay agent on the lab box tunnels straight around the router firewall. Keep those off lab machines.
