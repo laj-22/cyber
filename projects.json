@@ -21,7 +21,8 @@ permalink: /projects.json
     "tags": {{ post.tags | jsonify }},
     "image": {{ img | default: "" | jsonify }},
     "weight": {{ post.weight | default: 3 }},
-    "project": {{ post.project | default: "" | jsonify }}
+    "project": {{ post.project | default: "" | jsonify }},
+    "impact": {% if post.impact %}{{ post.impact | jsonify }}{% else %}[]{% endif %}
   }{% unless forloop.last %},{% endunless %}
 {%- endfor %}
 ]

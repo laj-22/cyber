@@ -8,6 +8,10 @@ media_subpath: /assets/img/posts/isolating-my-home-lab-on-openwrt
 image: cover.png
 weight: 2
 project: Home lab
+impact:
+  - Lab box reaches the internet but can't open a single connection to home devices (tested)
+  - Port-level isolation on the router itself, no extra switch or hardware
+  - Change made with a full backup and a 5-minute auto-revert, undone in one command
 ---
 > For educational purposes only. Everything here was done on equipment I own or with explicit permission. Only test networks and systems you own or are authorized to test.
 {: .prompt-info }
