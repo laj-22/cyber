@@ -5,7 +5,7 @@ tags: [homelab, openwrt, firewall, networking, raspberry-pi]
 description: One router port turned into an isolated lab network, so a deliberately vulnerable Raspberry Pi can reach the internet but never my home devices.
 date: 2026-11-30 18:08:48 +0400
 media_subpath: /assets/img/posts/isolating-my-home-lab-on-openwrt
-image: cover.png
+image: https://laj-22.github.io/cyber/assets/img/posts/isolating-my-home-lab-on-openwrt/cover.png
 weight: 2
 project: Home lab
 impact:

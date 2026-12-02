@@ -9,7 +9,7 @@ impact:
   - One page covers every subnetting task, from a single mask to nested VLAN plans with Cisco config
   - Endless practice in 26 question types; a wrong answer is matched to the classic mistake behind it
   - 122 automated tests, including every answer recomputed independently and a real-browser run
-image: cover.png
+image: https://laj-22.github.io/cyber/assets/img/posts/building-a-subnet-calculator-with-practice-mode/cover.png
 date: 2026-12-02 19:27:40 +0400
 media_subpath: /assets/img/posts/building-a-subnet-calculator-with-practice-mode
 ---
