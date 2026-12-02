@@ -4,7 +4,8 @@
 platforms:
   - type: Linkedin
     icon: "fab fa-linkedin"
-    link: "https://www.linkedin.com/sharing/share-offsite/?url=URL"
+    # composer link: opens a new post with this text typed in (share-offsite only takes a URL)
+    link: "https://www.linkedin.com/feed/?shareActive=true&text=Check%20out%20my%20project%3A%20TITLE%0A%0AURL"
 
   - type: Twitter
     icon: "fa-brands fa-square-x-twitter"
